@@ -1,6 +1,6 @@
 {
   "common": {
-    "applyNow": "Apply Now",
+    "applyNow": "Preview enquiry",
     "applyForAdmission": "Apply for Admission 2026",
     "exploreDepartments": "Explore Departments",
     "downloadProspectus": "Download Prospectus",
@@ -19,7 +19,7 @@
     "industrial": "Industrial"
   },
   "topBar": {
-    "admissionBadge": "Admission Enquiry 2026 – open now",
+    "admissionBadge": "Unofficial admissions prototype",
     "phone": "+91 2794 222 222",
     "email": "admissions@gmbpolyrajula.ac.in"
   },
@@ -408,8 +408,9 @@
     }
   },
   "admissionModal": {
-    "eyebrow": "ADMISSION ENQUIRY 2026-27",
-    "title": "Apply for Diploma Admission",
+    "notice": "Use fictional details only. No enquiry will be sent.",
+    "eyebrow": "Example form",
+    "title": "Try an admissions enquiry",
     "fullName": "Full Name *",
     "fullNamePlaceholder": "e.g. Ramesh K. Rathod",
     "phone": "Mobile Number *",
@@ -421,9 +422,9 @@
     "sscPlaceholder": "e.g. 74.50",
     "city": "Current City / Taluka (e.g. Rajula, Jafrabad, Amreli)",
     "cityPlaceholder": "e.g. Rajula",
-    "submit": "Submit Application Details",
-    "successTitle": "Application Registered Successfully!",
-    "successMessage": "Thank you, {name}. Our admission counselling desk will contact you at {phone} with the ACPDC counselling schedule and document verification guide for {branch}.",
+    "submit": "Check example details",
+    "successTitle": "Preview complete",
+    "successMessage": "Your entries passed local validation. No enquiry was sent or saved by this form.",
     "closeWindow": "Close Window"
   },
   "prospectusModal": {

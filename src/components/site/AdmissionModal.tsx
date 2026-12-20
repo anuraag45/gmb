@@ -105,10 +105,7 @@ export const AdmissionModal: React.FC<AdmissionModalProps> = ({
             {t('admissionModal.successTitle')}
           </h3>
           <p className="text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
-            {t('admissionModal.successMessage')
-              .replace('{name}', fullName)
-              .replace('{phone}', phone)
-              .replace('{branch}', branch)}
+            {t('admissionModal.successMessage')}
           </p>
           <div className="pt-4 flex justify-center">
             <Button variant="primary" onClick={handleReset}>
@@ -126,7 +123,7 @@ export const AdmissionModal: React.FC<AdmissionModalProps> = ({
               {t('admissionModal.title')}
             </h3>
             <p className="text-xs text-slate-500 mt-1">
-              {t('header.instituteName')} · {SITE_INFO.authority}
+              {t('admissionModal.notice')}
             </p>
           </div>
 

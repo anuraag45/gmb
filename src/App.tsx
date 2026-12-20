@@ -28,6 +28,7 @@ export function App() {
   return (
     <div className="min-h-screen bg-white text-slate-900 flex flex-col pb-16 md:pb-0 w-full max-w-full overflow-x-hidden">
       {/* Top Notification Bar & Navbar */}
+      <aside className="bg-amber-100 text-center text-black p-3">Unofficial admissions prototype. Use fictional details only. Confirm eligibility and scholarships directly with the institution.</aside>
       <Header onApplyClick={() => handleOpenApply()} />
 
       {/* Main Content Sections */}
