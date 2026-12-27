@@ -25,7 +25,7 @@ export const AdmissionModal: React.FC<AdmissionModalProps> = ({
   const [fullName, setFullName] = useState('');
   const [phone, setPhone] = useState('');
   const [email, setEmail] = useState('');
-  const [branch, setBranch] = useState(defaultBranch || 'Computer Engineering');
+  const [branch, setBranch] = useState('');
   const [sscPercent, setSscPercent] = useState('');
   const [city, setCity] = useState('');
   const [botTrap, setBotTrap] = useState(''); // Honeypot anti-bot field
@@ -83,6 +83,7 @@ export const AdmissionModal: React.FC<AdmissionModalProps> = ({
   };
 
   const handleReset = () => {
+    setBranch('');
     setSubmitted(false);
     setErrorMessage('');
     setFullName('');
@@ -95,7 +96,7 @@ export const AdmissionModal: React.FC<AdmissionModalProps> = ({
   };
 
   return (
-    <Dialog open={open} onOpenChange={onOpenChange}>
+    <Dialog open={open} onOpenChange={next => next ? onOpenChange(true) : handleReset()}>
       {submitted ? (
         <div className="text-center py-8 space-y-4 animate-in fade-in zoom-in-95">
           <div className="w-16 h-16 bg-emerald-100 text-emerald-600 rounded-full flex items-center justify-center mx-auto">
@@ -201,7 +202,7 @@ export const AdmissionModal: React.FC<AdmissionModalProps> = ({
                   {t('admissionModal.department')}
                 </label>
                 <select
-                  value={branch}
+                  value={branch || defaultBranch || t("departments.items.computer.name", "Computer Engineering")}
                   onChange={(e) => setBranch(e.target.value)}
                   className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 focus:outline-none focus:ring-2 focus:ring-[#0B2F52] focus:border-transparent text-slate-900 bg-white"
                 >
